@@ -11,8 +11,14 @@ export default {
     extend: {
       fontFamily: {
         body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
+        headline: ['"Space Grotesk"', 'sans-serif'],
         code: ['monospace'],
+      },
+      boxShadow: {
+        'pixel-purple': '4px 4px 0px hsl(var(--accent))',
+        'pixel-green': '4px 4px 0px hsl(var(--primary))',
+        'pixel-sm-purple': '2px 2px 0px hsl(var(--accent))',
+        'pixel-sm-green': '2px 2px 0px hsl(var(--primary))',
       },
       colors: {
         background: 'hsl(var(--background))',
@@ -67,9 +73,9 @@ export default {
         },
       },
       borderRadius: {
-        lg: 'var(--radius)',
-        md: 'calc(var(--radius) - 2px)',
-        sm: 'calc(var(--radius) - 4px)',
+        lg: '0.25rem',
+        md: '0.125rem',
+        sm: '0rem',
       },
       keyframes: {
         'accordion-down': {
